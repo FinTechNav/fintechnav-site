@@ -9,7 +9,7 @@
     "esbuild": "^0.28.2",
     "eslint": "^10.15.0",
     "husky": "^9.1.7",
-    "lint-staged": "^17.6.1",
+    "lint-staged": "^17.6.2",
     "prettier": "^3.10.1"
   },
   "scripts": {
@@ -33,7 +33,7 @@
   "dependencies": {
     "@netlify/blobs": "^11.1.9",
     "@netlify/identity": "^2.0.1",
-    "nodemailer": "^10.6.0"
+    "nodemailer": "^10.6.1"
   },
   "overrides": {
     "eslint": {
