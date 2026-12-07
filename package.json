@@ -7,9 +7,9 @@
   "description": "Professional biography website (fintechnav.com) & RedDay AI Stock Portfolio PWA (fintechnav.com/stock)",
   "devDependencies": {
     "esbuild": "^0.28.2",
-    "eslint": "^10.15.0",
+    "eslint": "^10.16.0",
     "husky": "^9.1.7",
-    "lint-staged": "^17.6.2",
+    "lint-staged": "^17.6.3",
     "prettier": "^3.10.1"
   },
   "scripts": {
@@ -31,9 +31,9 @@
     ]
   },
   "dependencies": {
-    "@netlify/blobs": "^11.1.9",
+    "@netlify/blobs": "^11.1.12",
     "@netlify/identity": "^2.0.1",
-    "nodemailer": "^10.6.1"
+    "nodemailer": "^10.6.2"
   },
   "overrides": {
     "eslint": {
